@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APEX MOTO — Pro Riding Gear for Superbikes</title>
+  <meta name="description" content="Track-grade helmets, leathers, gloves and boots for R1, Panigale, ZX-10R and every superbike that demands more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">APEX<span class="accent">MOTO</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#gear">Gear</a>
+        <a href="#tech">Tech</a>
+        <a href="#riders">Riders</a>
+        <a href="#contact">Support</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="btn btn-primary nav-cta">Shop</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" class="hero">
+    <div class="hero-bg">
+      <img id="heroImg" src="assets/hero-rider.jpg" alt="Pro racer with Yamaha R1" />
+      <div class="hero-fade"></div>
+      <div class="hero-fade-bottom"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="speed-stripes">
+      <span style="top:20%;animation-delay:0s"></span>
+      <span style="top:38%;animation-delay:0.8s"></span>
+      <span style="top:56%;animation-delay:1.6s"></span>
+      <span style="top:74%;animation-delay:2.4s"></span>
+    </div>
+    <div class="container hero-content">
+      <div class="eyebrow rise"><span class="bar"></span><span class="flicker">EST. 2007 · TRACK FORGED</span></div>
+      <h1 class="display rise" style="animation-delay:.1s">RIDE LIKE<br><span class="accent">YOU MEAN IT.</span></h1>
+      <p class="lead rise" style="animation-delay:.3s">
+        Race-bred protection engineered for R1, Panigale V4, ZX-10R and every machine that punishes hesitation. Worn by 14 World Superbike podium finishers.
+      </p>
+      <div class="cta-row rise" style="animation-delay:.5s">
+        <a href="#gear" class="btn btn-primary">Shop Race Gear <span class="arrow">→</span></a>
+        <a href="#tech" class="btn btn-ghost">The Tech</a>
+      </div>
+      <div class="stats rise" style="animation-delay:.7s">
+        <div><div class="stat-num">14</div><div class="stat-lbl">WSBK Podiums</div></div>
+        <div><div class="stat-num">320</div><div class="stat-lbl">km/h Tested</div></div>
+        <div><div class="stat-num">0</div><div class="stat-lbl">Compromises</div></div>
+      </div>
+    </div>
+    <div class="wheel" aria-hidden="true">
+      <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+      <div class="spoke" style="transform:rotate(0deg)"></div>
+      <div class="spoke" style="transform:rotate(45deg)"></div>
+      <div class="spoke" style="transform:rotate(90deg)"></div>
+      <div class="spoke" style="transform:rotate(135deg)"></div>
+      <div class="spoke" style="transform:rotate(180deg)"></div>
+      <div class="spoke" style="transform:rotate(225deg)"></div>
+      <div class="spoke" style="transform:rotate(270deg)"></div>
+      <div class="spoke" style="transform:rotate(315deg)"></div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker-track" id="ticker"></div>
+  </div>
+
+  <!-- GEAR -->
+  <section id="gear" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="kicker">02 — THE ARSENAL</div>
+          <h2 class="h2">Weapons of <span class="stroke">Choice</span></h2>
+        </div>
+        <p class="muted max-md">Hand-built in Bologna, tested at Mugello. Every piece is the result of two decades of feedback from elite racers.</p>
+      </div>
+      <div class="grid grid-4" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- TECH -->
+  <section id="tech" class="section tech-section">
+    <div class="tech-bg"><img id="bikeImg" src="assets/superbike.jpg" alt="Superbike on track" loading="lazy" /><div class="tech-fade"></div></div>
+    <div class="container">
+      <div class="kicker">03 — ENGINEERING</div>
+      <h2 class="h2 mb-lg">No Marketing.<br><span class="accent">Just Data.</span></h2>
+      <div class="features">
+        <div class="feature"><div class="feat-num">01</div><h3>FIM Certified</h3><p>Every shell tested under MotoGP-spec impact protocols at 8.5 m/s.</p><div class="feat-bar"></div></div>
+        <div class="feature"><div class="feat-num">02</div><h3>Carbon Construction</h3><p>Aerospace-grade 3K carbon weave. 28% lighter than fiberglass.</p><div class="feat-bar"></div></div>
+        <div class="feature"><div class="feat-num">03</div><h3>Track Tuned Fit</h3><p>Engineered for a tucked, race-position ergonomics. No fatigue at 280 km/h.</p><div class="feat-bar"></div></div>
+        <div class="feature"><div class="feat-num">04</div><h3>Crash Replacement</h3><p>Free shell replacement within 24 months of any documented incident.</p><div class="feat-bar"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RIDERS -->
+  <section id="riders" class="section carbon">
+    <div class="container">
+      <div class="center mb-lg">
+        <div class="kicker">04 — THE PROS</div>
+        <h2 class="h2">Backed By <span class="accent">Riders</span></h2>
+      </div>
+      <div class="grid grid-3">
+        <figure class="quote"><div class="qmark">"</div><blockquote>I crashed at 240 km/h at Phillip Island. Walked away. That's all I need to say.</blockquote><figcaption><div class="q-name">Marco Bellini</div><div class="q-role">WSBK #27</div></figcaption></figure>
+        <figure class="quote"><div class="qmark">"</div><blockquote>The fit is unreal. Like the suit isn't even there until you tuck and it locks in.</blockquote><figcaption><div class="q-name">Yuki Tanaka</div><div class="q-role">All Japan SBK Champion</div></figcaption></figure>
+        <figure class="quote"><div class="qmark">"</div><blockquote>Switched from a major brand last season. Better ventilation, lower fatigue, same price.</blockquote><figcaption><div class="q-name">Sofia Reyes</div><div class="q-role">MotoAmerica Pro</div></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="container contact-grid">
+      <div>
+        <div class="kicker">05 — TALK TO US</div>
+        <h2 class="h2">Fit Session?<br><span class="accent">Book It.</span></h2>
+        <p class="muted mt-md">Drop into the flagship for a 60-minute custom fit session with our master leathersmiths. No appointment fee.</p>
+        <div class="contact-list">
+          <div class="contact-row"><span class="c-l">Flagship</span><span class="c-v">Via Emilia 47, Bologna, Italy</span></div>
+          <div class="contact-row"><span class="c-l">Phone</span><span class="c-v">+39 051 800 4470</span></div>
+          <div class="contact-row"><span class="c-l">Email</span><span class="c-v">race@apexmoto.cc</span></div>
+          <div class="contact-row"><span class="c-l">Hours</span><span class="c-v">Tue–Sat · 10:00 – 19:00</span></div>
+        </div>
+      </div>
+      <form class="form-card" id="contactForm">
+        <h3>Request a Callback</h3>
+        <label><span>Full Name</span><input type="text" placeholder="Valentino Rossi" required /></label>
+        <label><span>Email</span><input type="email" placeholder="you@track.day" required /></label>
+        <label><span>Your Bike</span><input type="text" placeholder="Yamaha R1 2024" /></label>
+        <label><span>Interested In</span>
+          <select>
+            <option>Custom 1-piece suit</option>
+            <option>Helmet fitting</option>
+            <option>Full kit consultation</option>
+            <option>Track day rental</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Send Request →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="span-2">
+        <div class="logo-text">APEX<span class="accent">MOTO</span></div>
+        <p class="muted mt-md max-sm">Pro-spec riding gear, engineered in Italy. For the riders who treat the track like a second home.</p>
+      </div>
+      <div><div class="foot-h">Shop</div><ul><li><a href="#gear">Helmets</a></li><li><a href="#gear">Suits</a></li><li><a href="#gear">Gloves</a></li><li><a href="#gear">Boots</a></li></ul></div>
+      <div><div class="foot-h">Company</div><ul><li><a href="#tech">Tech</a></li><li><a href="#riders">Riders</a></li><li><a href="#contact">Contact</a></li><li><a href="#contact">Crash Replacement</a></li></ul></div>
+    </div>
+    <div class="container foot-bottom">
+      <span>© 2026 Apex Moto S.r.l. — All rights reserved.</span>
+      <span class="accent glow">Built for those who twist the throttle.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
